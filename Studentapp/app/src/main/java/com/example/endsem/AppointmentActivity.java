@@ -85,16 +85,16 @@ public class AppointmentActivity extends AppCompatActivity {
 
             ContentValues cv = new ContentValues();
             cv.put("username", username);
-            cv.put("doctor_type", spDoctor.getSelectedItem().toString());
+            cv.put("subject", spDoctor.getSelectedItem().toString());
+            cv.put("internal_marks", etSymptoms.getText().toString());
+            cv.put("revaluation", tgEmergency.isChecked() ? "Yes" : "No");
             cv.put("date", tvDate.getText().toString());
             cv.put("time", tvTime.getText().toString());
-            cv.put("emergency_case", tgEmergency.isChecked() ? "Yes" : "No");
-            cv.put("symptoms", etSymptoms.getText().toString());
 
-            long id = db.insert("appointments", null, cv);
+            long id = db.insert("marks", null, cv);
 
             Toast.makeText(this,
-                    "Appointment Booked. ID: " + id,
+                    "Marks Saved. ID: " + id,
                     Toast.LENGTH_LONG).show();
         });
     }

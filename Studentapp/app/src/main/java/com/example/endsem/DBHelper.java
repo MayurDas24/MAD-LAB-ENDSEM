@@ -15,31 +15,29 @@ public class DBHelper extends SQLiteOpenHelper {
     @Override
     public void onCreate(SQLiteDatabase db) {
 
-        db.execSQL("CREATE TABLE patients(" +
+        db.execSQL("CREATE TABLE students(" +
                 "name TEXT," +
                 "username TEXT PRIMARY KEY," +
                 "password TEXT," +
                 "gender TEXT," +
-                "blood_group TEXT," +
-                "interests TEXT)");
+                "branch TEXT," +
+                "skills TEXT)");
 
-        db.execSQL("CREATE TABLE appointments(" +
+        db.execSQL("CREATE TABLE marks(" +
                 "id INTEGER PRIMARY KEY AUTOINCREMENT," +
                 "username TEXT," +
-                "doctor_type TEXT," +
-                "date TEXT," +
-                "time TEXT," +
-                "emergency_case TEXT," +
-                "symptoms TEXT)");
+                "subject TEXT," +
+                "internal_marks TEXT," +
+                "external_marks TEXT," +
+                "revaluation TEXT)");
 
-        db.execSQL("CREATE TABLE medicine_orders(" +
+        db.execSQL("CREATE TABLE attendance(" +
                 "id INTEGER PRIMARY KEY AUTOINCREMENT," +
                 "username TEXT," +
-                "medicines TEXT," +
-                "quantity TEXT," +
-                "delivery_type TEXT," +
-                "speed TEXT," +
-                "total TEXT)");
+                "subjects TEXT," +
+                "total_classes TEXT," +
+                "attended_classes TEXT," +
+                "alert_level TEXT)");
     }
 
     @Override

@@ -13,7 +13,7 @@
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Hospital Dashboard"
+            android:text=" Dashboard"
             android:textSize="28sp"
             android:textStyle="bold"
             android:layout_gravity="center"/>
@@ -22,21 +22,21 @@
             android:id="@+id/btnAppointment"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Book Appointment"
+            android:text="Enter marks"
             android:layout_marginTop="20dp"/>
 
         <Button
             android:id="@+id/btnMedicine"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Order Medicines"
+            android:text="Attendance"
             android:layout_marginTop="10dp"/>
 
         <Button
             android:id="@+id/btnProfile"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="My Profile"
+            android:text="View Result"
             android:layout_marginTop="10dp"/>
 
         <Button

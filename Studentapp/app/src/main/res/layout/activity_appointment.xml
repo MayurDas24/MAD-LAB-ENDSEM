@@ -13,7 +13,7 @@
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Book Appointment"
+            android:text="Enter marks"
             android:textSize="26sp"
             android:textStyle="bold"
             android:layout_gravity="center"/>
@@ -64,7 +64,7 @@
             android:id="@+id/etSymptoms"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:hint="Enter Symptoms"
+            android:hint="Enter Internals"
             android:layout_marginTop="15dp"/>
 
         <Button

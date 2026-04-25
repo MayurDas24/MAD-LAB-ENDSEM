@@ -42,7 +42,7 @@ public class RegisterActivity extends AppCompatActivity {
 
         db = new DBHelper(this);
 
-        String blood[] = {"A+", "A-", "B+", "B-", "O+", "O-", "AB+"};
+        String blood[] = {"CSE", "ECE", "MECH", "CIVIL", "IT"};
 
         ArrayAdapter<String> ad = new ArrayAdapter<>(
                 this,
